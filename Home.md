@@ -1,7 +1,7 @@
 Welcome to the Products wiki!
 
 [What is ecommerce](https://smartcs.org/what-is-e-commerce/)
-What is e-commerce ?
+
 The buying and sale of things over an electronic medium, such as the internet, is referred to as e-commerce or ecommerce. 
 
 Nowadays, when someone says e-commerce, they usually mean the buying and selling of items through the internet. E-commerce, on the other hand, refers to any transaction that takes place through the internet.
