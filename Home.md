@@ -53,4 +53,4 @@ As a result, having an online presence will assist you in providing your custome
 
 The majority of clients nowadays want to do their own research, so what better method to give them with all the information they require? Not only will this help kids make better judgments, but it will also free up some time for you.
 
-Simply click the icon to discover more about our various e-commerce solutions.
+Simply click the [icon](https://smartcs.org/contact-us)to discover more about our various e-commerce solutions.
